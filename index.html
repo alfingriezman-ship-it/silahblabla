@@ -1,0 +1,472 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Absensi Siswa MA Miftahul Ulum
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-gray-50 min-h-screen flex flex-col">
+  <!-- Header -->
+  <header class="bg-white shadow">
+   <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+    <div class="flex items-center space-x-3">
+     <img alt="Logo MA Miftahul Ulum, a green and white emblem with Islamic calligraphy" class="w-12 h-12 rounded" height="48" src="https://storage.googleapis.com/a1aa/image/0ea2fe01-9a88-4327-aebb-a4f2fe228d2a.jpg" width="48"/>
+     <h1 class="text-2xl font-semibold text-green-700">
+      MA Miftahul Ulum
+     </h1>
+    </div>
+    <nav class="hidden md:flex space-x-8 text-gray-700 font-medium">
+     <a class="hover:text-green-700 transition" href="#">
+      Beranda
+     </a>
+     <a class="hover:text-green-700 transition" href="#absensi">
+      Absensi
+     </a>
+     <a class="hover:text-green-700 transition" href="#jadwal">
+      Jadwal
+     </a>
+     <a class="hover:text-green-700 transition" href="#berita">
+      Berita
+     </a>
+     <a class="hover:text-green-700 transition" href="#kontak">
+      Kontak
+     </a>
+    </nav>
+    <button aria-label="Toggle menu" class="md:hidden text-green-700 focus:outline-none" id="menu-btn">
+     <i class="fas fa-bars fa-lg">
+     </i>
+    </button>
+   </div>
+   <nav class="md:hidden bg-white border-t border-gray-200 hidden flex-col space-y-2 px-4 py-3" id="mobile-menu">
+    <a class="block text-gray-700 font-medium py-1 hover:text-green-700 transition" href="#">
+     Beranda
+    </a>
+    <a class="block text-gray-700 font-medium py-1 hover:text-green-700 transition" href="#absensi">
+     Absensi
+    </a>
+    <a class="block text-gray-700 font-medium py-1 hover:text-green-700 transition" href="#jadwal">
+     Jadwal
+    </a>
+    <a class="block text-gray-700 font-medium py-1 hover:text-green-700 transition" href="#berita">
+     Berita
+    </a>
+    <a class="block text-gray-700 font-medium py-1 hover:text-green-700 transition" href="#kontak">
+     Kontak
+    </a>
+   </nav>
+  </header>
+  <main class="flex-grow container mx-auto px-4 py-8">
+   <!-- Hero Section -->
+   <section class="text-center mb-12">
+    <h2 class="text-4xl font-extrabold text-green-800 mb-4">
+     Selamat Datang di Sistem Absensi Siswa MA Miftahul Ulum
+    </h2>
+    <p class="text-lg text-gray-700 max-w-3xl mx-auto">
+     Sistem ini memudahkan siswa dan guru untuk melakukan absensi secara cepat dan akurat.
+    </p>
+    <img alt="Students in classroom using digital attendance system with laptops and tablets, bright and modern school environment" class="mx-auto mt-8 rounded-lg shadow-lg w-full max-w-4xl" height="300" src="https://storage.googleapis.com/a1aa/image/bb86d36c-0771-4070-9e1d-eef8bb3202a8.jpg" width="600"/>
+   </section>
+   <!-- Absensi Section -->
+   <section class="mb-16" id="absensi">
+    <h3 class="text-3xl font-semibold text-green-700 mb-6 text-center">
+     Form Absensi Siswa
+    </h3>
+    <form action="#" class="max-w-xl mx-auto bg-white p-8 rounded-lg shadow-md" method="POST">
+     <div class="mb-5">
+      <label class="block text-gray-700 font-medium mb-2" for="nis">
+       NIS (Nomor Induk Siswa)
+      </label>
+      <input class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500" id="nis" name="nis" placeholder="Masukkan NIS Anda" required="" type="text"/>
+     </div>
+     <div class="mb-5">
+      <label class="block text-gray-700 font-medium mb-2" for="nama">
+       Nama Lengkap
+      </label>
+      <input class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required="" type="text"/>
+     </div>
+     <div class="mb-5">
+      <label class="block text-gray-700 font-medium mb-2" for="kelas">
+       Kelas
+      </label>
+      <select class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500" id="kelas" name="kelas" required="">
+       <option disabled="" selected="" value="">
+        Pilih kelas
+       </option>
+       <option value="10">
+        10
+       </option>
+       <option value="11">
+        11
+       </option>
+       <option value="12">
+        12
+       </option>
+      </select>
+     </div>
+     <div class="mb-5">
+      <label class="block text-gray-700 font-medium mb-2" for="tanggal">
+       Tanggal Absensi
+      </label>
+      <input class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500" id="tanggal" name="tanggal" required="" type="date"/>
+     </div>
+     <div class="mb-5">
+      <label class="block text-gray-700 font-medium mb-2">
+       Status Kehadiran
+      </label>
+      <div class="flex space-x-6">
+       <label class="inline-flex items-center">
+        <input class="form-radio text-green-600" name="status" required="" type="radio" value="Hadir"/>
+        <span class="ml-2">
+         Hadir
+        </span>
+       </label>
+       <label class="inline-flex items-center">
+        <input class="form-radio text-yellow-500" name="status" type="radio" value="Sakit"/>
+        <span class="ml-2">
+         Sakit
+        </span>
+       </label>
+       <label class="inline-flex items-center">
+        <input class="form-radio text-blue-500" name="status" type="radio" value="Izin"/>
+        <span class="ml-2">
+         Izin
+        </span>
+       </label>
+       <label class="inline-flex items-center">
+        <input class="form-radio text-red-600" name="status" type="radio" value="Alpa"/>
+        <span class="ml-2">
+         Alpa
+        </span>
+       </label>
+      </div>
+     </div>
+     <button class="w-full bg-green-700 text-white font-semibold py-3 rounded hover:bg-green-800 transition" type="submit">
+      Submit Absensi
+     </button>
+    </form>
+   </section>
+   <!-- Jadwal Pelajaran Section -->
+   <section class="mb-16" id="jadwal">
+    <h3 class="text-3xl font-semibold text-green-700 mb-6 text-center">
+     Jadwal Pelajaran
+    </h3>
+    <div class="overflow-x-auto">
+     <table class="min-w-full bg-white rounded-lg shadow-md">
+      <thead class="bg-green-700 text-white">
+       <tr>
+        <th class="py-3 px-6 text-left">
+         Hari
+        </th>
+        <th class="py-3 px-6 text-left">
+         Jam
+        </th>
+        <th class="py-3 px-6 text-left">
+         Mata Pelajaran
+        </th>
+        <th class="py-3 px-6 text-left">
+         Guru
+        </th>
+        <th class="py-3 px-6 text-left">
+         Kelas
+        </th>
+       </tr>
+      </thead>
+      <tbody class="text-gray-700">
+       <tr class="border-b hover:bg-green-50">
+        <td class="py-3 px-6">
+         Senin
+        </td>
+        <td class="py-3 px-6">
+         07:00 - 08:30
+        </td>
+        <td class="py-3 px-6">
+         Matematika
+        </td>
+        <td class="py-3 px-6">
+         Bapak Ahmad
+        </td>
+        <td class="py-3 px-6">
+         10
+        </td>
+       </tr>
+       <tr class="border-b hover:bg-green-50 bg-green-50">
+        <td class="py-3 px-6">
+         Senin
+        </td>
+        <td class="py-3 px-6">
+         08:30 - 10:00
+        </td>
+        <td class="py-3 px-6">
+         Bahasa Indonesia
+        </td>
+        <td class="py-3 px-6">
+         Ibu Sari
+        </td>
+        <td class="py-3 px-6">
+         10
+        </td>
+       </tr>
+       <tr class="border-b hover:bg-green-50">
+        <td class="py-3 px-6">
+         Selasa
+        </td>
+        <td class="py-3 px-6">
+         07:00 - 08:30
+        </td>
+        <td class="py-3 px-6">
+         Fisika
+        </td>
+        <td class="py-3 px-6">
+         Bapak Budi
+        </td>
+        <td class="py-3 px-6">
+         11
+        </td>
+       </tr>
+       <tr class="border-b hover:bg-green-50 bg-green-50">
+        <td class="py-3 px-6">
+         Selasa
+        </td>
+        <td class="py-3 px-6">
+         08:30 - 10:00
+        </td>
+        <td class="py-3 px-6">
+         Bahasa Inggris
+        </td>
+        <td class="py-3 px-6">
+         Ibu Lina
+        </td>
+        <td class="py-3 px-6">
+         11
+        </td>
+       </tr>
+       <tr class="border-b hover:bg-green-50">
+        <td class="py-3 px-6">
+         Rabu
+        </td>
+        <td class="py-3 px-6">
+         07:00 - 08:30
+        </td>
+        <td class="py-3 px-6">
+         Kimia
+        </td>
+        <td class="py-3 px-6">
+         Bapak Joko
+        </td>
+        <td class="py-3 px-6">
+         12
+        </td>
+       </tr>
+       <tr class="border-b hover:bg-green-50 bg-green-50">
+        <td class="py-3 px-6">
+         Rabu
+        </td>
+        <td class="py-3 px-6">
+         08:30 - 10:00
+        </td>
+        <td class="py-3 px-6">
+         Sejarah
+        </td>
+        <td class="py-3 px-6">
+         Ibu Dewi
+        </td>
+        <td class="py-3 px-6">
+         12
+        </td>
+       </tr>
+       <tr class="border-b hover:bg-green-50">
+        <td class="py-3 px-6">
+         Kamis
+        </td>
+        <td class="py-3 px-6">
+         07:00 - 08:30
+        </td>
+        <td class="py-3 px-6">
+         Pendidikan Agama Islam
+        </td>
+        <td class="py-3 px-6">
+         Ustadz Hasan
+        </td>
+        <td class="py-3 px-6">
+         10
+        </td>
+       </tr>
+       <tr class="border-b hover:bg-green-50 bg-green-50">
+        <td class="py-3 px-6">
+         Kamis
+        </td>
+        <td class="py-3 px-6">
+         08:30 - 10:00
+        </td>
+        <td class="py-3 px-6">
+         Ekonomi
+        </td>
+        <td class="py-3 px-6">
+         Ibu Rina
+        </td>
+        <td class="py-3 px-6">
+         11
+        </td>
+       </tr>
+       <tr class="border-b hover:bg-green-50">
+        <td class="py-3 px-6">
+         Jumat
+        </td>
+        <td class="py-3 px-6">
+         07:00 - 08:30
+        </td>
+        <td class="py-3 px-6">
+         Seni Budaya
+        </td>
+        <td class="py-3 px-6">
+         Bapak Agus
+        </td>
+        <td class="py-3 px-6">
+         12
+        </td>
+       </tr>
+       <tr class="hover:bg-green-50 bg-green-50">
+        <td class="py-3 px-6">
+         Jumat
+        </td>
+        <td class="py-3 px-6">
+         08:30 - 10:00
+        </td>
+        <td class="py-3 px-6">
+         Olahraga
+        </td>
+        <td class="py-3 px-6">
+         Ibu Fitri
+        </td>
+        <td class="py-3 px-6">
+         10,11,12
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+   </section>
+   <!-- Berita Terbaru Section -->
+   <section class="mb-16" id="berita">
+    <h3 class="text-3xl font-semibold text-green-700 mb-6 text-center">
+     Berita Terbaru
+    </h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+      <img alt="Opening ceremony of a school event with students and teachers gathered in the school yard, colorful decorations and banners" class="w-full h-48 object-cover" height="300" src="https://storage.googleapis.com/a1aa/image/0dbbabd6-7596-4ebd-9563-50fa3f76ab9f.jpg" width="600"/>
+      <div class="p-6 flex flex-col flex-grow">
+       <h4 class="text-xl font-semibold mb-2 text-green-800">
+        Upacara Pembukaan Tahun Ajaran Baru
+       </h4>
+       <p class="text-gray-700 flex-grow">
+        MA Miftahul Ulum mengadakan upacara pembukaan tahun ajaran baru dengan protokol kesehatan ketat.
+       </p>
+       <time class="mt-4 text-sm text-gray-500" datetime="2024-06-01">
+        1 Juni 2024
+       </time>
+      </div>
+     </article>
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+      <img alt="Students participating in a science competition, showing experiments and teamwork in a bright classroom" class="w-full h-48 object-cover" height="300" src="https://storage.googleapis.com/a1aa/image/fa4f63bc-1707-47e5-7cf3-ed03e616a4fa.jpg" width="600"/>
+      <div class="p-6 flex flex-col flex-grow">
+       <h4 class="text-xl font-semibold mb-2 text-green-800">
+        Siswa MA Miftahul Ulum Juara Lomba Sains
+       </h4>
+       <p class="text-gray-700 flex-grow">
+        Tim sains MA Miftahul Ulum berhasil meraih juara pertama dalam lomba sains tingkat provinsi.
+       </p>
+       <time class="mt-4 text-sm text-gray-500" datetime="2024-05-20">
+        20 Mei 2024
+       </time>
+      </div>
+     </article>
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
+      <img alt="Teacher training workshop with educators learning new teaching methods in a modern classroom" class="w-full h-48 object-cover" height="300" src="https://storage.googleapis.com/a1aa/image/801d491c-14f9-4cc3-1282-0005b035f33b.jpg" width="600"/>
+      <div class="p-6 flex flex-col flex-grow">
+       <h4 class="text-xl font-semibold mb-2 text-green-800">
+        Workshop Pengembangan Kompetensi Guru
+       </h4>
+       <p class="text-gray-700 flex-grow">
+        Guru-guru MA Miftahul Ulum mengikuti workshop untuk meningkatkan kompetensi mengajar dan teknologi pendidikan.
+       </p>
+       <time class="mt-4 text-sm text-gray-500" datetime="2024-05-10">
+        10 Mei 2024
+       </time>
+      </div>
+     </article>
+    </div>
+   </section>
+   <!-- Kontak Section -->
+   <section class="mb-16 max-w-4xl mx-auto" id="kontak">
+    <h3 class="text-3xl font-semibold text-green-700 mb-6 text-center">
+     Kontak Kami
+    </h3>
+    <div class="bg-white rounded-lg shadow-md p-8">
+     <div class="flex flex-col md:flex-row md:space-x-8">
+      <div class="mb-8 md:mb-0 md:w-1/2">
+       <h4 class="text-xl font-semibold mb-4 text-green-800">
+        Alamat
+       </h4>
+       <p class="text-gray-700">
+        Jl. Raya Miftahul Ulum No. 123, Desa Sukamaju, Kabupaten Bandung, Jawa Barat, Indonesia
+       </p>
+       <h4 class="text-xl font-semibold mt-6 mb-4 text-green-800">
+        Telepon
+       </h4>
+       <p class="text-gray-700">
+        +62 22 1234 5678
+       </p>
+       <h4 class="text-xl font-semibold mt-6 mb-4 text-green-800">
+        Email
+       </h4>
+       <p class="text-gray-700">
+        info@miftahululum.sch.id
+       </p>
+      </div>
+      <form action="#" class="md:w-1/2" method="POST">
+       <label class="block text-gray-700 font-medium mb-2" for="namaKontak">
+        Nama
+       </label>
+       <input class="w-full border border-gray-300 rounded px-4 py-2 mb-4 focus:outline-none focus:ring-2 focus:ring-green-500" id="namaKontak" name="namaKontak" placeholder="Nama Anda" required="" type="text"/>
+       <label class="block text-gray-700 font-medium mb-2" for="emailKontak">
+        Email
+       </label>
+       <input class="w-full border border-gray-300 rounded px-4 py-2 mb-4 focus:outline-none focus:ring-2 focus:ring-green-500" id="emailKontak" name="emailKontak" placeholder="Email Anda" required="" type="email"/>
+       <label class="block text-gray-700 font-medium mb-2" for="pesan">
+        Pesan
+       </label>
+       <textarea class="w-full border border-gray-300 rounded px-4 py-2 mb-4 focus:outline-none focus:ring-2 focus:ring-green-500 resize-none" id="pesan" name="pesan" placeholder="Tulis pesan Anda" required="" rows="4"></textarea>
+       <button class="w-full bg-green-700 text-white font-semibold py-3 rounded hover:bg-green-800 transition" type="submit">
+        Kirim Pesan
+       </button>
+      </form>
+     </div>
+    </div>
+   </section>
+  </main>
+  <!-- Footer -->
+  <footer class="bg-green-700 text-white py-6">
+   <div class="container mx-auto px-4 text-center text-sm">
+    © 2024 MA Miftahul Ulum. All rights reserved.
+   </div>
+  </footer>
+  <script>
+   const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+ </body>
+</html>
